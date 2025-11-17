@@ -1,0 +1,4 @@
+C:\Users\jeffb\RiderProjects\PuzzleGenerator\obj\Debug\net8.0-windows\PuzzleGenerator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jeffb\RiderProjects\PuzzleGenerator\obj\Debug\net8.0-windows\PuzzleGenerator.AssemblyInfoInputs.cache
+C:\Users\jeffb\RiderProjects\PuzzleGenerator\obj\Debug\net8.0-windows\PuzzleGenerator.AssemblyInfo.cs
+C:\Users\jeffb\RiderProjects\PuzzleGenerator\obj\Debug\net8.0-windows\PuzzleGenerator.csproj.CoreCompileInputs.cache

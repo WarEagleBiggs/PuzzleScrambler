@@ -1,0 +1,17 @@
+C:\Users\jeffb\RiderProjects\PuzzleGenerator\bin\Debug\net9.0\PuzzleGenerator.exe
+C:\Users\jeffb\RiderProjects\PuzzleGenerator\bin\Debug\net9.0\PuzzleGenerator.deps.json
+C:\Users\jeffb\RiderProjects\PuzzleGenerator\bin\Debug\net9.0\PuzzleGenerator.runtimeconfig.json
+C:\Users\jeffb\RiderProjects\PuzzleGenerator\bin\Debug\net9.0\PuzzleGenerator.dll
+C:\Users\jeffb\RiderProjects\PuzzleGenerator\bin\Debug\net9.0\PuzzleGenerator.pdb
+C:\Users\jeffb\RiderProjects\PuzzleGenerator\bin\Debug\net9.0\SixLabors.ImageSharp.dll
+C:\Users\jeffb\RiderProjects\PuzzleGenerator\obj\Debug\net9.0\PuzzleGenerator.csproj.AssemblyReference.cache
+C:\Users\jeffb\RiderProjects\PuzzleGenerator\obj\Debug\net9.0\PuzzleGenerator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jeffb\RiderProjects\PuzzleGenerator\obj\Debug\net9.0\PuzzleGenerator.AssemblyInfoInputs.cache
+C:\Users\jeffb\RiderProjects\PuzzleGenerator\obj\Debug\net9.0\PuzzleGenerator.AssemblyInfo.cs
+C:\Users\jeffb\RiderProjects\PuzzleGenerator\obj\Debug\net9.0\PuzzleGenerator.csproj.CoreCompileInputs.cache
+C:\Users\jeffb\RiderProjects\PuzzleGenerator\obj\Debug\net9.0\PuzzleGe.B940F4A8.Up2Date
+C:\Users\jeffb\RiderProjects\PuzzleGenerator\obj\Debug\net9.0\PuzzleGenerator.dll
+C:\Users\jeffb\RiderProjects\PuzzleGenerator\obj\Debug\net9.0\refint\PuzzleGenerator.dll
+C:\Users\jeffb\RiderProjects\PuzzleGenerator\obj\Debug\net9.0\PuzzleGenerator.pdb
+C:\Users\jeffb\RiderProjects\PuzzleGenerator\obj\Debug\net9.0\PuzzleGenerator.genruntimeconfig.cache
+C:\Users\jeffb\RiderProjects\PuzzleGenerator\obj\Debug\net9.0\ref\PuzzleGenerator.dll
